@@ -1,0 +1,7 @@
+Flask
+Pillow
+numpy
+scikit-image
+werkzeug
+torch # optional (install the appropriate wheel for your platform)
+torchvision # optional

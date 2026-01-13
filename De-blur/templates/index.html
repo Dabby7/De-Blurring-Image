@@ -1,0 +1,23 @@
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Image Deblurring</title>
+    <style>body{font-family:Arial;padding:20px;} .preview{max-width:400px;}</style>
+</head>
+<body>
+    <h1>Upload Image to Deblur</h1>
+    <form method="post" action="/process" enctype="multipart/form-data">
+        <input type="file" name="file" accept="image/*" required>
+        <br><br>
+        <label>Method:</label>
+        <select name="method">
+            <option value="deep">Deep model (if available)</option>
+            <option value="classical">Classical fallback (unsupervised_wiener)</option>
+        </select>
+        <br><br>
+        <button type="submit">Upload & Deblur</button>
+    </form>
+    <hr>
+    <p>Place your deep model weights at <code>models/deblur_model.pth</code> if you want the deep option to work.</p>
+</body>
+</html>
